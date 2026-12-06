@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20242E"/><stop offset="1" stop-color="#0E1016"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <g>
+<rect x="200" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="468" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="602" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="736" width="112" height="112" rx="22" fill="#E8B04A"/>
+<rect x="334" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="468" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="602" width="112" height="112" rx="22" fill="#E2725B"/>
+<rect x="334" y="736" width="112" height="112" rx="22" fill="#E2725B"/>
+<rect x="468" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="468" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="468" y="468" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="468" y="602" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="468" y="736" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="602" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="602" y="334" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="468" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="602" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="736" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="736" y="200" width="112" height="112" rx="22" fill="#FFFFFF"/>
+<path d="M776 230 L776 282 L820 256 Z" fill="#0E1016"/>
+<rect x="736" y="334" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="468" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="602" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="736" width="112" height="112" rx="22" fill="#5BD1B0"/>
+  </g></svg>

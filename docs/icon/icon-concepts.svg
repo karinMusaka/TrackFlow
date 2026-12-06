@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1240" viewBox="0 0 1240 1240"><rect width="1240" height="1240" fill="#F4F4F6"/><text x="620" y="62" text-anchor="middle" font-family="Hiragino Sans" font-weight="700" font-size="34" fill="#222">TrackFlow アイコン案</text><g transform="translate(40,90) scale(0.44)">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3150"/><stop offset="1" stop-color="#141826"/></linearGradient>
+    <linearGradient id="lnA" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7FE0C9"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgA)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2">
+    <line x1="180" y1="300" x2="844" y2="300"/><line x1="180" y1="420" x2="844" y2="420"/><line x1="180" y1="540" x2="844" y2="540"/><line x1="180" y1="660" x2="844" y2="660"/><line x1="180" y1="780" x2="844" y2="780"/>
+  </g>
+  <rect x="190" y="700" width="230" height="64" rx="14" fill="#E8B04A"/>
+  <rect x="300" y="580" width="250" height="64" rx="14" fill="#E2725B"/>
+  <rect x="420" y="460" width="260" height="64" rx="14" fill="#B26FE0"/>
+  <rect x="540" y="340" width="250" height="64" rx="14" fill="#4C8DF6"/>
+  <rect x="660" y="220" width="160" height="64" rx="14" fill="#5BD1B0"/>
+  <path d="M190 820 C 380 800, 520 640, 640 470 S 790 250, 830 215" fill="none" stroke="url(#lnA)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="832" cy="214" r="30" fill="#FFFFFF"/>
+</g><g transform="translate(478,390) scale(0.11)">
+  <defs>
+    <linearGradient id="bgAs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3150"/><stop offset="1" stop-color="#141826"/></linearGradient>
+    <linearGradient id="lnAs" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7FE0C9"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgAs)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2">
+    <line x1="180" y1="300" x2="844" y2="300"/><line x1="180" y1="420" x2="844" y2="420"/><line x1="180" y1="540" x2="844" y2="540"/><line x1="180" y1="660" x2="844" y2="660"/><line x1="180" y1="780" x2="844" y2="780"/>
+  </g>
+  <rect x="190" y="700" width="230" height="64" rx="14" fill="#E8B04A"/>
+  <rect x="300" y="580" width="250" height="64" rx="14" fill="#E2725B"/>
+  <rect x="420" y="460" width="260" height="64" rx="14" fill="#B26FE0"/>
+  <rect x="540" y="340" width="250" height="64" rx="14" fill="#4C8DF6"/>
+  <rect x="660" y="220" width="160" height="64" rx="14" fill="#5BD1B0"/>
+  <path d="M190 820 C 380 800, 520 640, 640 470 S 790 250, 830 215" fill="none" stroke="url(#lnAs)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="832" cy="214" r="30" fill="#FFFFFF"/>
+</g><text x="535" y="528" text-anchor="middle" font-family="Hiragino Sans" font-size="15" fill="#888">小さいサイズ</text><text x="265" y="580" text-anchor="middle" font-family="Hiragino Sans" font-weight="600" font-size="26" fill="#222">A　タイムライン×上昇カーブ</text><text x="265" y="614" text-anchor="middle" font-family="Hiragino Sans" font-size="18" fill="#666">クリップの階段と、右上へ伸びる進捗の曲線</text><g transform="translate(660,90) scale(0.44)">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2C8A"/><stop offset="1" stop-color="#151A3A"/></linearGradient>
+    <linearGradient id="arcB" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4C8DF6"/><stop offset="1" stop-color="#7FF0C8"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgB)"/>
+  <circle cx="512" cy="512" r="270" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="64"/>
+  <circle cx="512" cy="512" r="270" fill="none" stroke="url(#arcB)" stroke-width="64" stroke-linecap="round"
+          stroke-dasharray="1272 1696" transform="rotate(-90 512 512)"/>
+  <circle cx="242" cy="512" r="44" fill="#FFFFFF"/>
+  <rect x="392" y="430" width="150" height="34" rx="10" fill="#E8B04A"/>
+  <rect x="452" y="482" width="180" height="34" rx="10" fill="#E2725B"/>
+  <rect x="412" y="534" width="120" height="34" rx="10" fill="#B26FE0"/>
+  <rect x="482" y="586" width="150" height="34" rx="10" fill="#5BD1B0"/>
+</g><g transform="translate(1098,390) scale(0.11)">
+  <defs>
+    <linearGradient id="bgBs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2C8A"/><stop offset="1" stop-color="#151A3A"/></linearGradient>
+    <linearGradient id="arcBs" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4C8DF6"/><stop offset="1" stop-color="#7FF0C8"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgBs)"/>
+  <circle cx="512" cy="512" r="270" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="64"/>
+  <circle cx="512" cy="512" r="270" fill="none" stroke="url(#arcBs)" stroke-width="64" stroke-linecap="round"
+          stroke-dasharray="1272 1696" transform="rotate(-90 512 512)"/>
+  <circle cx="242" cy="512" r="44" fill="#FFFFFF"/>
+  <rect x="392" y="430" width="150" height="34" rx="10" fill="#E8B04A"/>
+  <rect x="452" y="482" width="180" height="34" rx="10" fill="#E2725B"/>
+  <rect x="412" y="534" width="120" height="34" rx="10" fill="#B26FE0"/>
+  <rect x="482" y="586" width="150" height="34" rx="10" fill="#5BD1B0"/>
+</g><text x="1155" y="528" text-anchor="middle" font-family="Hiragino Sans" font-size="15" fill="#888">小さいサイズ</text><text x="885" y="580" text-anchor="middle" font-family="Hiragino Sans" font-weight="600" font-size="26" fill="#222">B　ペースリング</text><text x="885" y="614" text-anchor="middle" font-family="Hiragino Sans" font-size="18" fill="#666">進捗のリングとペースメーカーの点</text><g transform="translate(40,665) scale(0.44)">
+  <defs>
+    <linearGradient id="bgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#D6336C"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgC)"/>
+  <g fill="#FFFFFF">
+    <rect x="200" y="300" width="300" height="56" rx="28" fill-opacity="0.35"/>
+    <rect x="200" y="400" width="430" height="56" rx="28" fill-opacity="0.45"/>
+    <rect x="200" y="500" width="360" height="56" rx="28" fill-opacity="0.55"/>
+    <rect x="200" y="600" width="520" height="56" rx="28" fill-opacity="0.65"/>
+    <rect x="200" y="700" width="460" height="56" rx="28" fill-opacity="0.75"/>
+  </g>
+  <path d="M210 790 C 420 780, 560 600, 650 440 S 760 270, 800 250" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+  <path d="M735 225 L 830 232 L 790 318 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+</g><g transform="translate(478,965) scale(0.11)">
+  <defs>
+    <linearGradient id="bgCs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#D6336C"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgCs)"/>
+  <g fill="#FFFFFF">
+    <rect x="200" y="300" width="300" height="56" rx="28" fill-opacity="0.35"/>
+    <rect x="200" y="400" width="430" height="56" rx="28" fill-opacity="0.45"/>
+    <rect x="200" y="500" width="360" height="56" rx="28" fill-opacity="0.55"/>
+    <rect x="200" y="600" width="520" height="56" rx="28" fill-opacity="0.65"/>
+    <rect x="200" y="700" width="460" height="56" rx="28" fill-opacity="0.75"/>
+  </g>
+  <path d="M210 790 C 420 780, 560 600, 650 440 S 760 270, 800 250" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+  <path d="M735 225 L 830 232 L 790 318 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+</g><text x="535" y="1103" text-anchor="middle" font-family="Hiragino Sans" font-size="15" fill="#888">小さいサイズ</text><text x="265" y="1155" text-anchor="middle" font-family="Hiragino Sans" font-weight="600" font-size="26" fill="#222">C　フロー（暖色）</text><text x="265" y="1189" text-anchor="middle" font-family="Hiragino Sans" font-size="18" fill="#666">トラックのレーンと上向きの矢印</text><g transform="translate(660,665) scale(0.44)">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20242E"/><stop offset="1" stop-color="#0E1016"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgD)"/>
+  <g>
+<rect x="200" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="468" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="602" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="736" width="112" height="112" rx="22" fill="#E8B04A"/>
+<rect x="334" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="468" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="602" width="112" height="112" rx="22" fill="#E2725B"/>
+<rect x="334" y="736" width="112" height="112" rx="22" fill="#E2725B"/>
+<rect x="468" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="468" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="468" y="468" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="468" y="602" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="468" y="736" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="602" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="602" y="334" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="468" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="602" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="736" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="736" y="200" width="112" height="112" rx="22" fill="#FFFFFF"/>
+<path d="M776 230 L776 282 L820 256 Z" fill="#0E1016"/>
+<rect x="736" y="334" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="468" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="602" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="736" width="112" height="112" rx="22" fill="#5BD1B0"/>
+  </g></g><g transform="translate(1098,965) scale(0.11)">
+  <defs>
+    <linearGradient id="bgDs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20242E"/><stop offset="1" stop-color="#0E1016"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bgDs)"/>
+  <g>
+<rect x="200" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="468" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="602" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="200" y="736" width="112" height="112" rx="22" fill="#E8B04A"/>
+<rect x="334" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="468" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="334" y="602" width="112" height="112" rx="22" fill="#E2725B"/>
+<rect x="334" y="736" width="112" height="112" rx="22" fill="#E2725B"/>
+<rect x="468" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="468" y="334" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="468" y="468" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="468" y="602" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="468" y="736" width="112" height="112" rx="22" fill="#B26FE0"/>
+<rect x="602" y="200" width="112" height="112" rx="22" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="602" y="334" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="468" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="602" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="602" y="736" width="112" height="112" rx="22" fill="#4C8DF6"/>
+<rect x="736" y="200" width="112" height="112" rx="22" fill="#FFFFFF"/>
+<path d="M776 230 L776 282 L820 256 Z" fill="#0E1016"/>
+<rect x="736" y="334" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="468" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="602" width="112" height="112" rx="22" fill="#5BD1B0"/>
+<rect x="736" y="736" width="112" height="112" rx="22" fill="#5BD1B0"/>
+  </g></g><text x="1155" y="1103" text-anchor="middle" font-family="Hiragino Sans" font-size="15" fill="#888">小さいサイズ</text><text x="885" y="1155" text-anchor="middle" font-family="Hiragino Sans" font-weight="600" font-size="26" fill="#222">D　セッショングリッド</text><text x="885" y="1189" text-anchor="middle" font-family="Hiragino Sans" font-size="18" fill="#666">左下から点灯していくクリップと再生ボタン</text></svg>
